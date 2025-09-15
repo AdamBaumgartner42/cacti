@@ -1,3 +1,11 @@
+Adam Instructions:
+
+Build source: $ make
+
+Process configs: $ make run_all
+
+Results: saved in cache_"L1d,L1i,L2,L3".txt files
+
 -----------------------------------------------------------
 
 

@@ -26,3 +26,9 @@ clean_opt: obj_opt
 	@$(MAKE) TAG=opt -C . -f $(TAR).mk clean
 	rm -rf $<
 
+run_all: cacti
+	./cacti -infile cache_L1d.cfg > cacti_L1d.txt
+	./cacti -infile cache_L1i.cfg > cacti_L1i.txt
+	./cacti -infile cache_L2.cfg  > cacti_L2.txt
+	./cacti -infile cache_L3.cfg  > cacti_L3.txt
+
